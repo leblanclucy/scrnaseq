@@ -1,6 +1,6 @@
 **Workflow**
 
-1) Download raw data
+1) After looking for interesting data sets on GEO, download raw data (fastq files) from ENA using the accession ID
 2) Align to reference genomes
 3) Differential gene expression analysis
 4) RNA velocity?
